@@ -1,0 +1,852 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  overflow: hidden;
+}
+
+/* =========================
+   PÁGINA INICIAL
+========================= */
+
+.inicio {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+
+  background: radial-gradient(
+    circle at 50% 40%,
+    #9d7bea 0%,
+    #5d438f 35%,
+    #211b32 75%,
+    #111018 100%
+  );
+}
+
+/* Tarjeta */
+
+.tarjeta {
+  width: min(90%, 480px);
+  padding: 55px 40px;
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+  border-radius: 28px;
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow:
+    0 25px 80px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+
+  z-index: 5;
+
+  animation: aparecer 1s ease;
+}
+
+/* Icono */
+
+.icono {
+  width: 65px;
+  height: 65px;
+
+  margin: 0 auto 25px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.12);
+
+  color: white;
+  font-size: 38px;
+
+  box-shadow: 0 0 30px rgba(180, 150, 255, 0.35);
+}
+
+/* Texto pequeño */
+
+.pequeno {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+/* Pedro */
+
+.tarjeta h1 {
+  margin-top: 10px;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 48px;
+  color: white;
+}
+
+/* Pregunta */
+
+.pregunta {
+  margin-top: 12px;
+
+  color: white;
+  font-size: 20px;
+}
+
+/* Botones */
+
+.botones {
+  margin-top: 35px;
+
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+
+  padding: 13px 35px;
+
+  border-radius: 14px;
+
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* Sí */
+
+.btn-si {
+  color: #332348;
+
+  background: white;
+
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.18);
+}
+
+.btn-si:hover {
+  transform: translateY(-3px) scale(1.04);
+
+  box-shadow: 0 12px 35px rgba(255, 255, 255, 0.28);
+}
+
+/* No */
+
+.btn-no {
+  color: white;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-no:hover {
+  transform: translateY(-3px);
+}
+
+/* Mensaje */
+
+#mensaje {
+  min-height: 25px;
+  margin-top: 20px;
+
+  color: #e7d8ff;
+  font-size: 14px;
+}
+
+/* Brillos */
+
+.brillo {
+  position: absolute;
+
+  width: 4px;
+  height: 4px;
+
+  background: white;
+
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 10px white,
+    0 0 20px #c8aaff;
+
+  animation: flotar 4s infinite ease-in-out;
+}
+
+.brillo1 {
+  top: 20%;
+  left: 20%;
+}
+
+.brillo2 {
+  top: 70%;
+  right: 20%;
+
+  animation-delay: 1s;
+}
+
+.brillo3 {
+  top: 30%;
+  right: 15%;
+
+  animation-delay: 2s;
+}
+
+/* Animaciones */
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: scale(0.9) translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes flotar {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+
+  50% {
+    transform: translateY(-25px);
+    opacity: 1;
+  }
+}
+
+/* Celular */
+
+@media (max-width: 600px) {
+  .tarjeta {
+    padding: 45px 25px;
+  }
+
+  .tarjeta h1 {
+    font-size: 40px;
+  }
+
+  .pregunta {
+    font-size: 18px;
+  }
+}
+
+/* =====================================
+   PÁGINA DE LOS TE AMO
+===================================== */
+
+.pagina-amor {
+  min-height: 100vh;
+  background: #100d18;
+  color: white;
+  overflow-x: hidden;
+  overflow-y: auto;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+}
+
+/* Fondo */
+
+.fondo {
+  position: fixed;
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at 50% 35%,
+      rgba(155, 119, 230, 0.35),
+      transparent 35%
+    ),
+    radial-gradient(circle at 10% 80%, rgba(125, 91, 190, 0.2), transparent 30%);
+
+  pointer-events: none;
+}
+
+/* Contenido */
+
+.contenido-amor {
+  position: relative;
+  z-index: 3;
+
+  width: min(1000px, 92%);
+
+  padding: 70px 20px;
+
+  text-align: center;
+
+  animation: aparecerAmor 1.5s ease;
+}
+
+/* Icono */
+
+.icono-amor {
+  width: 58px;
+  height: 58px;
+
+  margin: 0 auto 18px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  color: #d9c4ff;
+
+  box-shadow: 0 0 35px rgba(170, 130, 255, 0.25);
+}
+
+.icono-amor svg {
+  width: 25px;
+}
+
+/* Etiqueta */
+
+.etiqueta {
+  font-size: 12px;
+
+  letter-spacing: 4px;
+
+  color: rgba(255, 255, 255, 0.55);
+}
+
+/* Título */
+
+.contenido-amor h1 {
+  margin-top: 8px;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: clamp(80px, 13vw, 150px);
+
+  line-height: 0.95;
+
+  color: white;
+
+  text-shadow:
+    0 0 25px rgba(195, 165, 255, 0.5),
+    0 0 70px rgba(155, 110, 230, 0.25);
+
+  animation: latidoAmor 3s infinite ease-in-out;
+}
+
+/* Subtítulo */
+
+.subtitulo {
+  margin-top: 18px;
+
+  font-size: 16px;
+
+  color: #cdbce8;
+
+  letter-spacing: 1px;
+}
+
+/* Idiomas */
+
+.idiomas {
+  margin-top: 45px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 12px;
+}
+
+.idiomas span {
+  padding: 11px 17px;
+
+  border-radius: 100px;
+
+  font-size: 14px;
+
+  color: #eee7f8;
+
+  background: rgba(255, 255, 255, 0.055);
+
+  border: 1px solid rgba(255, 255, 255, 0.11);
+
+  backdrop-filter: blur(8px);
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+
+  animation: flotarIdioma 5s infinite ease-in-out;
+}
+
+.idiomas span:nth-child(2) {
+  animation-delay: 0.4s;
+}
+
+.idiomas span:nth-child(3) {
+  animation-delay: 0.8s;
+}
+
+.idiomas span:nth-child(4) {
+  animation-delay: 1.2s;
+}
+
+.idiomas span:nth-child(5) {
+  animation-delay: 1.6s;
+}
+
+.idiomas span:nth-child(6) {
+  animation-delay: 2s;
+}
+
+.idiomas span:hover {
+  transform: translateY(-6px) scale(1.05);
+
+  background: rgba(180, 145, 245, 0.15);
+
+  border-color: rgba(210, 190, 255, 0.3);
+}
+
+/* Separador */
+
+.separador {
+  width: 80px;
+  height: 1px;
+
+  margin: 50px auto 30px;
+
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Mensaje */
+
+.mensaje-amor {
+  font-size: 17px;
+
+  line-height: 1.8;
+
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.mensaje-amor strong {
+  color: white;
+}
+
+/* Firma */
+
+.firma {
+  margin-top: 30px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color: rgba(255, 255, 255, 0.55);
+
+  font-size: 14px;
+}
+
+.firma strong {
+  color: #d9c5ff;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 20px;
+}
+
+.firma svg {
+  width: 17px;
+
+  color: #c7a7ff;
+}
+
+/* Botón música */
+
+.boton-musica {
+  position: fixed;
+
+  right: 25px;
+  bottom: 25px;
+
+  z-index: 10;
+
+  width: 48px;
+  height: 48px;
+
+  padding: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+
+  color: white;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  backdrop-filter: blur(10px);
+}
+
+.boton-musica svg {
+  width: 19px;
+}
+
+/* Animaciones */
+
+@keyframes aparecerAmor {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes latidoAmor {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.025);
+  }
+}
+
+@keyframes flotarIdioma {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+/* Móvil */
+
+@media (max-width: 600px) {
+  .contenido-amor {
+    padding: 55px 10px;
+  }
+
+  .idiomas {
+    gap: 8px;
+  }
+
+  .idiomas span {
+    font-size: 12px;
+    padding: 9px 13px;
+  }
+
+  .mensaje-amor {
+    font-size: 15px;
+  }
+}
+
+/* Partículas */
+
+#particulas {
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 1;
+
+  pointer-events: none;
+}
+
+.particula {
+  position: absolute;
+
+  width: 3px;
+  height: 3px;
+
+  border-radius: 50%;
+
+  background: white;
+
+  opacity: 0.4;
+
+  box-shadow: 0 0 8px #cdb3ff;
+
+  animation: aparecerParticula 4s infinite ease-in-out;
+}
+
+@keyframes aparecerParticula {
+  0%,
+  100% {
+    opacity: 0.1;
+    transform: scale(0.7);
+  }
+
+  50% {
+    opacity: 0.8;
+    transform: scale(1.5);
+  }
+}
+
+.corazon-final {
+  margin-top: 100px;
+  padding: 50px 0 100px;
+
+  text-align: center;
+}
+
+.texto-corazon {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 15px;
+}
+
+.corazon-te-amo {
+  position: relative;
+
+  width: 650px;
+  height: 500px;
+
+  max-width: 95vw;
+
+  margin: 30px auto;
+}
+
+.corazon-te-amo span {
+  position: absolute;
+
+  transform: translate(-50%, -50%);
+
+  color: #e9dcff;
+
+  font-size: 12px;
+
+  white-space: nowrap;
+
+  text-shadow: 0 0 10px rgba(205, 170, 255, 0.8);
+
+  animation: aparecerPalabra 2s ease forwards;
+
+  opacity: 0;
+}
+
+@keyframes aparecerPalabra {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.5);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+.texto-corazon-final {
+  margin-top: 20px;
+
+  color: rgba(255, 255, 255, 0.65);
+
+  line-height: 1.8;
+}
+
+.texto-corazon-final strong {
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .corazon-te-amo {
+    height: 350px;
+  }
+
+  .corazon-te-amo span {
+    font-size: 8px;
+  }
+}
+
+.seccion-carta {
+  padding: 50px 0 120px;
+
+  text-align: center;
+
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.abrir-carta {
+  margin-top: 20px;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color: #332348;
+
+  background: white;
+
+  box-shadow: 0 10px 35px rgba(180, 140, 240, 0.2);
+}
+
+.abrir-carta svg {
+  width: 18px;
+}
+
+.modal-carta {
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 100;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  background: rgba(10, 8, 15, 0.75);
+
+  backdrop-filter: blur(12px);
+
+  opacity: 0;
+
+  pointer-events: none;
+
+  transition: opacity 0.4s ease;
+}
+
+.modal-carta.mostrar {
+  opacity: 1;
+
+  pointer-events: auto;
+}
+
+.carta {
+  position: relative;
+
+  width: min(600px, 95vw);
+
+  max-height: 85vh;
+
+  overflow-y: auto;
+
+  padding: 55px 45px;
+
+  border-radius: 25px;
+
+  background: linear-gradient(145deg, #ffffff, #f4effc);
+
+  color: #2b2335;
+
+  box-shadow: 0 30px 100px rgba(0, 0, 0, 0.45);
+
+  transform: translateY(30px) scale(0.95);
+
+  transition: transform 0.5s ease;
+}
+
+.modal-carta.mostrar .carta {
+  transform: translateY(0) scale(1);
+}
+
+.cerrar-carta {
+  position: absolute;
+
+  top: 15px;
+  right: 18px;
+
+  width: 35px;
+  height: 35px;
+
+  padding: 0;
+
+  background: transparent;
+
+  color: #75627f;
+
+  font-size: 28px;
+}
+
+.sobre-icono {
+  width: 55px;
+  height: 55px;
+
+  margin: 0 auto 30px;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+
+  background: #eee4ff;
+
+  color: #8d6bc4;
+}
+
+.sobre-icono svg {
+  width: 22px;
+}
+
+.texto-carta {
+  text-align: left;
+
+  font-size: 16px;
+
+  line-height: 1.8;
+}
+
+.texto-carta p {
+  margin-bottom: 22px;
+}
+
+.piropo {
+  text-align: center;
+
+  font-weight: 600;
+
+  color: #72519e;
+}

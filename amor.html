@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para Pedro 💜</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Iconos -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="pagina-amor">
+
+    <!-- Fondo -->
+    <div class="fondo"></div>
+
+    <!-- Partículas -->
+    <div id="particulas"></div>
+
+    <main class="contenido-amor">
+
+        <div class="icono-amor">
+            <i data-lucide="heart"></i>
+        </div>
+
+        <p class="etiqueta">
+            PARA TI, PEDRO
+        </p>
+
+        <h1>
+            Te amo
+        </h1>
+
+        <p class="subtitulo">
+            en todos los idiomas del mundo
+        </p>
+
+        <div class="idiomas">
+
+            <span>Te amo</span>
+            <span>I love you</span>
+            <span>Je t'aime</span>
+            <span>Ti amo</span>
+            <span>Ich liebe dich</span>
+            <span>Eu te amo</span>
+            <span>Я тебя люблю</span>
+            <span>我爱你</span>
+            <span>愛してる</span>
+            <span>사랑해</span>
+            <span>أحبك</span>
+            <span>Σ' αγαπώ</span>
+            <span>Ik hou van jou</span>
+            <span>Jeg elsker deg</span>
+            <span>Jag älskar dig</span>
+            <span>Te iubesc</span>
+            <span>Volim te</span>
+            <span>Seni seviyorum</span>
+
+        </div>
+
+        <div class="separador"></div>
+
+        <section class="seccion-carta">
+
+            <p class="texto-previo">
+                Hay algo más para ti...
+            </p>
+
+            <button class="abrir-carta" onclick="abrirCarta()">
+                <i data-lucide="mail"></i>
+                Abrir carta
+            </button>
+
+        </section>
+
+
+
+        <div class="modal-carta" id="modalCarta">
+
+            <div class="carta">
+
+                <button class="cerrar-carta" onclick="cerrarCarta()">
+                    ×
+                </button>
+
+                <div class="sobre-icono">
+                    <i data-lucide="heart"></i>
+                </div>
+
+                <div class="texto-carta">
+
+                    <p>
+                        Me haces feliz de una manera que no sé explicar. Aunque estemos lejos, contigo siento una
+                        cercanía que me encanta.
+
+                        Quiero seguir construyendo esto contigo, mejorar cada día y disfrutar todo lo que nos queda por
+                        vivir.
+
+                        No importa lo que pasó antes, me importa lo que tenemos ahora.
+
+                    
+                    </p>
+
+                    <p class="piropo">
+                        Porque tú sí eres un mango bajito,
+                        de esos que uno no quiere soltar. 🇻🇪
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="separador"></div>
+
+        <p class="mensaje-amor">
+            No importa el idioma...
+            <br>
+            <strong>siempre significará lo mismo.</strong>
+        </p>
+
+        <div class="firma">
+
+            <span>Con amor,</span>
+
+            <strong>Orleidys</strong>
+
+            <i data-lucide="heart"></i>
+
+        </div>
+
+    </main>
+
+    <button class="boton-musica" onclick="activarMusica()">
+        <i data-lucide="music"></i>
+    </button>
+
+    <script src="script.js"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>
